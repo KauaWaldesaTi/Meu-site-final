@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio Seleção Brasileira</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images/cbf-logo.png" alt="Logo CBF">
+  </div>
+  <h1>Portfólio Seleção Brasileira</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#stats">Estatísticas</a></li>
+    <li><a href="#players">Jogadores</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section id="stats">
+    <h2>Estatísticas da Seleção</h2>
+    <ul>
+      <li>Partidas: 12</li>
+      <li>Vitórias: 8</li>
+      <li>Empates: 2</li>
+      <li>Derrotas: 2</li>
+      <li>Gols marcados: 28</li>
+      <li>Gols sofridos: 9</li>
+    </ul>
+  </section>
+
+  <section id="players">
+    <h2>Jogadores em destaque</h2>
+    <div class="player-card" onclick="showModal('Neymar Jr.')">
+      <img src="images/neymar.jpg" alt="Neymar Jr.">
+      <h3>Neymar Jr.</h3>
+      <p>Atacante • #10</p>
+    </div>
+    <div class="player-card" onclick="showModal('Vinícius Jr.')">
+      <img src="images/vinicius.jpg" alt="Vinícius Jr.">
+      <h3>Vinícius Jr.</h3>
+      <p>Atacante • #11</p>
+    </div>
+    <div class="player-card" onclick="showModal('Alisson Becker')">
+      <img src="images/alisson.jpg" alt="Alisson Becker">
+      <h3>Alisson Becker</h3>
+      <p>Goleiro • #1</p>
+    </div>
+    <div class="player-card" onclick="showModal('Marquinhos')">
+      <img src="images/marquinhos.jpg" alt="Marquinhos">
+      <h3>Marquinhos</h3>
+      <p>Zagueiro • #4</p>
+    </div>
+  </section>
+</main>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+<footer>
+  <p>Portfólio demonstrativo - imagens são placeholders</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
